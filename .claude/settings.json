@@ -94,7 +94,6 @@
       "Bash(gh run watch*)",
       "Bash(gh run list*)",
       "Bash(gh run view*)"
-    ],
-    "defaultMode": "default"
+    ]
   }
 }
