@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# pull-local-copy.sh — download the most recent ENCRYPTED NexCare backup from
+# pull-local-copy.sh — download the most recent ENCRYPTED iMed backup from
 # Cloudflare R2 to a local folder, keeping it encrypted.
 #
 # This is a convenience tool for keeping a quick offline copy of the latest

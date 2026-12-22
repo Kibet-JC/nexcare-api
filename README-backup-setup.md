@@ -1,4 +1,4 @@
-# NexCare API — Offsite Database Backup & Restore Drill
+# iMed API — Offsite Database Backup & Restore Drill
 
 Automated, encrypted, offsite backups of the production PostgreSQL database,
 plus a local restore-drill to prove the backups are recoverable and to measure
@@ -73,9 +73,9 @@ Match the production server major version (18) so `pg_restore` loads cleanly.
 Your local `pg_restore` must also be **>= 18**.
 
 ```bash
-docker run -d --name nexcare-scratch \
+docker run -d --name imed-scratch \
   -e POSTGRES_PASSWORD=scratch \
-  -e POSTGRES_DB=nexcare_scratch \
+  -e POSTGRES_DB=imed_scratch \
   -p 5433:5432 \
   postgres:18
 ```
@@ -84,7 +84,7 @@ docker run -d --name nexcare-scratch \
 
 ```bash
 export BACKUP_PASSPHRASE='<the same passphrase used for backups>'
-export SCRATCH_DATABASE_URL='postgres://postgres:scratch@localhost:5433/nexcare_scratch'
+export SCRATCH_DATABASE_URL='postgres://postgres:scratch@localhost:5433/imed_scratch'
 ```
 
 ### 4. Run the drill
@@ -107,7 +107,7 @@ takes.
 ### 6. Tear down
 
 ```bash
-docker rm -f nexcare-scratch
+docker rm -f imed-scratch
 ```
 
 ---

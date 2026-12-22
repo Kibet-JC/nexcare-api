@@ -1,6 +1,6 @@
 // Error tracking (Sentry) — Issue H-7.
 //
-// NexCare reports server-side faults to Sentry so a 500 in production is
+// iMed reports server-side faults to Sentry so a 500 in production is
 // visible without shell access to the container. Three properties matter more
 // than the reporting itself, and they shape every decision in this file:
 //

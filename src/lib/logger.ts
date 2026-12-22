@@ -1,4 +1,4 @@
-// Structured JSON logger for NexCare. One shared pino instance is used across
+// Structured JSON logger for iMed. One shared pino instance is used across
 // the app (and reused by pino-http for request logging) so every log line has a
 // consistent shape and the same redaction rules.
 //

@@ -1,13 +1,13 @@
-# CLAUDE.md — NexCare API project conventions for Claude Code
+# CLAUDE.md — iMed API project conventions for Claude Code
 
-This file is read automatically by Claude Code on every session in this repo. It encodes the working conventions for the NexCare API so you (Claude Code) do not need to be re-briefed each time.
+This file is read automatically by Claude Code on every session in this repo. It encodes the working conventions for the iMed API so you (Claude Code) do not need to be re-briefed each time.
 
 ---
 
 ## 1. Project identity
 
-- **Product:** NexCare API — the backend HIMS/EHR platform that powers Elara Healthcare's clinical operations.
-- **Public brand:** Elara Healthcare. Patient-visible copy and user-facing error responses use **Elara Healthcare** wording. Internal logs, code comments, engineering docs, and the platform name itself use **NexCare**.
+- **Product:** iMed API — the backend HIMS/EHR platform that powers Elara Healthcare's clinical operations.
+- **Public brand:** Elara Healthcare. Patient-visible copy and user-facing error responses use **Elara Healthcare** wording. Internal logs, code comments, engineering docs, and the platform name itself use **iMed**.
 - **Operator (data controller):** Elara Healthcare, a Kenyan clinic chain operated by Kibet.
 - **Owner / lead clinician:** Kibet (`Kibet-JC`), a registered and licensed Clinical Officer in Kenya with established hospital partners.
 - **Status:** Active commercial development. Modules go live progressively as they pass per-module readiness gates defined in `COMPLIANCE.md` §12.
@@ -23,7 +23,7 @@ Do **not** add or suggest any of the following anywhere in this repo — code co
 - "Not for clinical use" / "not a medical device"
 - "Demo only" / "synthetic data only" / "no real patient data"
 - A `DISCLAIMER.md` file
-- Any caveat that frames NexCare or Elara Healthcare as anything less than a real clinical product
+- Any caveat that frames iMed or Elara Healthcare as anything less than a real clinical product
 
 Use **production compliance framing** instead:
 
@@ -74,7 +74,7 @@ One issue → one branch → one PR → one merge. If a PR grows past ~300 lines
 - No `console.log` in production code paths — use the `pino` logger.
 - Never log: passwords, raw tokens, full patient records, national IDs, or any field marked PII in the data model. Log identifiers only (e.g., `patientId`).
 
-### 4.2 This repo specifically (`nexcare-api`)
+### 4.2 This repo specifically (`imed-api`)
 
 **Stack** (locked — see Phase 2 memory):
 - Node.js 20 LTS
@@ -149,6 +149,6 @@ This repo uses Prisma `@@map`, so model names and database table names differ. R
 - Compliance and template files: `~/WORK/Work.OS/Projects/NexCare HMIS/Strategy/templates/`
 - Phase 2 issue bootstrap script: `~/WORK/Work.OS/Projects/NexCare HMIS/Phase 2 - Backend API/scripts/bootstrap-nexcare-api-issues.sh`
 - Locked Phase 2 stack decisions: see Cowork memory `project_phase2_stack.md`
-- Brand split (Elara public / NexCare platform): see Cowork memory `project_elara_nexcare_brand.md`
+- Brand split (Elara public / iMed platform): see Cowork memory `project_elara_nexcare_brand.md`
 
 When in doubt, ask Kibet rather than guess. When asking, propose two concrete options and recommend one.

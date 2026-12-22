@@ -52,7 +52,7 @@ export function createApp(): Express {
   //
   // Two of helmet's defaults are tuned for this service:
   //
-  // CSP — NexCare serves JSON only, never HTML, so the policy is a deny-all
+  // CSP — iMed serves JSON only, never HTML, so the policy is a deny-all
   // floor rather than a browser rendering policy. `useDefaults: false` drops
   // helmet's script/style/img allowances (meaningless here, and they only
   // widen what a reflected-content bug could reach): `default-src 'none'`
@@ -134,7 +134,7 @@ export function createApp(): Express {
   app.get('/api/v1/health', (_req: Request, res: Response) => {
     res.status(200).json({
       status: 'ok',
-      service: 'nexcare-api',
+      service: 'imed-api',
       timestamp: new Date().toISOString(),
     });
   });

@@ -1,6 +1,6 @@
 # Runbook — Uptime & Health Monitoring (H-5)
 
-External uptime monitoring for the live NexCare API, and the triage path to
+External uptime monitoring for the live iMed API, and the triage path to
 follow when it alerts. Written to be followable cold, with no prior context.
 
 ---

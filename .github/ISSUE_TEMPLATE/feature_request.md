@@ -1,6 +1,6 @@
 ---
 name: Feature request
-about: Propose a new capability for this NexCare module
+about: Propose a new capability for this iMed module
 title: ''
 labels: feature
 assignees: Kibet-JC
