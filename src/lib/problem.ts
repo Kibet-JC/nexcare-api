@@ -1,6 +1,6 @@
 // RFC 7807 Problem Details for HTTP APIs.
 //
-// Every error response from NexCare is serialised as `application/problem+json`
+// Every error response from iMed is serialised as `application/problem+json`
 // with a stable shape so clients (and the Elara Healthcare web app) can handle
 // failures uniformly. Stack traces are NEVER placed in the response body — they
 // are logged server-side via pino and stay there. See CLAUDE.md §4.2.

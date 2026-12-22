@@ -1,4 +1,4 @@
-# NexCare API
+# iMed API
 
 > **Live API:** https://nexcare-api-production.up.railway.app
 

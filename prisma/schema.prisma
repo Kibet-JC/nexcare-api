@@ -1,4 +1,4 @@
-// NexCare API — Prisma schema.
+// iMed API — Prisma schema.
 //
 // Defines the database connection, the client generator, and the domain models.
 // Every model follows the conventions in CLAUDE.md §4.2 — TIMESTAMPTZ dates,
@@ -94,7 +94,7 @@ enum Role {
   RECEPTIONIST
 }
 
-/// A NexCare staff account used to authenticate into the platform. Credentials
+/// An iMed staff account used to authenticate into the platform. Credentials
 /// are stored only as an argon2id hash (`passwordHash`) — never in plaintext,
 /// and `passwordHash` is never returned to API callers (see the user service's
 /// `toSafeUser`). Soft-deleted via `deletedAt` so an offboarded user's audit

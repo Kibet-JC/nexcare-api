@@ -4,7 +4,7 @@
 //
 // Design notes:
 //  - Limit hits return RFC 7807 (`application/problem+json`, 429) like every
-//    other error in NexCare, via a custom handler that delegates to HttpProblem
+//    other error in iMed, via a custom handler that delegates to HttpProblem
 //    through the terminal error handler (lib/problem.ts). express-rate-limit's
 //    default handler would send plain text, which would break the contract.
 //  - standardHeaders advertises the limit via the `RateLimit-*` headers (the
@@ -37,7 +37,7 @@ interface RateLimiterOptions {
 }
 
 /**
- * Factory over express-rate-limit that bakes in NexCare's conventions: RFC 7807
+ * Factory over express-rate-limit that bakes in iMed's conventions: RFC 7807
  * 429 responses, the draft standard headers, and test-environment skipping.
  */
 export function createRateLimiter(

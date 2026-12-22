@@ -16,7 +16,7 @@ await initSentry();
 const app = createApp();
 
 const server: Server = app.listen(env.PORT, () => {
-  logger.info({ port: env.PORT }, 'nexcare-api listening');
+  logger.info({ port: env.PORT }, 'imed-api listening');
 });
 
 /**

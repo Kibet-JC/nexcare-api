@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# restore-drill.sh — decrypt a NexCare backup and restore it into a scratch
+# restore-drill.sh — decrypt an iMed backup and restore it into a scratch
 # database to verify the backup is usable and to measure the RTO (recovery
 # time objective).
 #
@@ -10,7 +10,7 @@
 #
 # Usage:
 #   export BACKUP_PASSPHRASE=...            # same passphrase used to encrypt
-#   export SCRATCH_DATABASE_URL=postgres://...:5433/nexcare_scratch
+#   export SCRATCH_DATABASE_URL=postgres://...:5433/imed_scratch
 #   ./scripts/restore-drill.sh path/to/nexcare-<timestamp>.dump.gpg
 #
 # Compliance: the decrypted dump contains patient data. It is written to a
@@ -46,7 +46,7 @@ fi
 # --- Temp decrypted dump, cleaned up on exit (even on failure) -------------
 
 umask 077
-TMP_DUMP="$(mktemp -t nexcare-restore.XXXXXX.dump)"
+TMP_DUMP="$(mktemp -t imed-restore.XXXXXX.dump)"
 
 cleanup() {
   rm -f "$TMP_DUMP"

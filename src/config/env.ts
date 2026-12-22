@@ -1,6 +1,6 @@
 // Validated, typed environment configuration with fail-fast behaviour.
 //
-// Every external boundary in NexCare is validated (CLAUDE.md §4.1) — the
+// Every external boundary in iMed is validated (CLAUDE.md §4.1) — the
 // process environment is no exception. This module parses `process.env` once,
 // at import time, against a Zod schema. If anything is missing or malformed the
 // import throws immediately, so a misconfigured deploy fails on boot rather
@@ -109,7 +109,7 @@ const envSchema = z
     return { ...cfg, CORS_ALLOWED_ORIGINS: Object.freeze(origins) };
   });
 
-/** The validated shape of the process environment NexCare depends on. */
+/** The validated shape of the process environment iMed depends on. */
 export type Env = z.infer<typeof envSchema>;
 
 const parsed = envSchema.safeParse(process.env);

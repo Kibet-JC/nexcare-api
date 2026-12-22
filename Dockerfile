@@ -1,4 +1,4 @@
-# NexCare API production image.
+# iMed API production image.
 #
 # Multi-stage: a build stage compiles TypeScript and generates the Prisma client,
 # then a slim runtime stage carries only what's needed to serve and to run

@@ -1,4 +1,4 @@
-# NexCare API — security contact and disclosure policy (RFC 9116).
+# iMed API — security contact and disclosure policy (RFC 9116).
 # Full policy, scope, and response targets: SECURITY.md in the repository below.
 
 Contact: mailto:security@elarahealthcare.co.ke

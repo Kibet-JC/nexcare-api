@@ -11,7 +11,7 @@ describe('GET /api/v1/health', () => {
     expect(res.status).toBe(200);
     expect(res.body).toMatchObject({
       status: 'ok',
-      service: 'nexcare-api',
+      service: 'imed-api',
     });
     // timestamp is a valid ISO-8601 string.
     expect(typeof res.body.timestamp).toBe('string');

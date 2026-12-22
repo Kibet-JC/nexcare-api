@@ -1,6 +1,6 @@
 # Runbook — Database Backup & Restore (H-3)
 
-How NexCare's production PostgreSQL is backed up offsite, and the exact, tested
+How iMed's production PostgreSQL is backed up offsite, and the exact, tested
 procedure for proving a backup restores. Patient data is involved, so this is
 operated under the Kenya Data Protection Act, 2019 (see `COMPLIANCE.md`).
 
@@ -53,9 +53,9 @@ RTO (recovery time objective). Every command is copy-paste runnable.
 Match the production major version (18) so `pg_restore` loads cleanly.
 
 ```bash
-docker run -d --name nexcare-scratch \
+docker run -d --name imed-scratch \
   -e POSTGRES_PASSWORD=scratch \
-  -e POSTGRES_DB=nexcare_scratch \
+  -e POSTGRES_DB=imed_scratch \
   -p 5433:5432 \
   postgres:18
 ```
@@ -85,7 +85,7 @@ aws s3 cp "s3://nexcare-backups/$LATEST" "$LATEST" \
 
 ```bash
 export BACKUP_PASSPHRASE='<the same passphrase used for backups>'
-export SCRATCH_DATABASE_URL='postgres://postgres:scratch@localhost:5433/nexcare_scratch'
+export SCRATCH_DATABASE_URL='postgres://postgres:scratch@localhost:5433/imed_scratch'
 
 ./scripts/restore-drill.sh "$LATEST"
 ```
@@ -108,7 +108,7 @@ Note the printed `RTO: <n>s` in your operational log.
 KDPA data-minimisation — remove the scratch DB and any local dump when done.
 
 ```bash
-docker rm -f nexcare-scratch
+docker rm -f imed-scratch
 rm -f "$LATEST"
 ```
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# Post-deploy smoke test: confirm a running NexCare API answers its health probe.
+# Post-deploy smoke test: confirm a running iMed API answers its health probe.
 #
-# Usage:  scripts/smoke-test.sh https://nexcare-api.up.railway.app
+# Usage:  scripts/smoke-test.sh https://<service>.up.railway.app
 #         scripts/smoke-test.sh http://localhost:3000
 #
 # Curls <base-url>/api/v1/health and asserts HTTP 200 with a JSON body whose
@@ -12,7 +12,7 @@ set -euo pipefail
 BASE_URL="${1:-}"
 if [ -z "$BASE_URL" ]; then
   echo "usage: $0 <base-url>" >&2
-  echo "  e.g. $0 https://nexcare-api.up.railway.app" >&2
+  echo "  e.g. $0 https://<service>.up.railway.app" >&2
   exit 2
 fi
 

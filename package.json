@@ -1,8 +1,8 @@
 {
-  "name": "nexcare-api",
+  "name": "imed-api",
   "version": "0.0.0",
   "private": true,
-  "description": "NexCare API — backend HIMS/EHR platform powering Elara Healthcare clinical operations",
+  "description": "iMed API — backend HIMS/EHR platform powering Elara Healthcare clinical operations",
   "type": "module",
   "engines": {
     "node": ">=20 <21"

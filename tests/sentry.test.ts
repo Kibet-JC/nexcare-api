@@ -147,7 +147,7 @@ describe('sentry error tracking', () => {
       return {
         event_id: 'abc123',
         message: 'no patient with ID 23456789 or phone +254712345678',
-        server_name: 'nexcare-api-production-7f9c',
+        server_name: 'imed-api-production-7f9c',
         user: { id: 'usr_1', email: 'jane.doe@example.com', ip_address: '41.90.1.2' },
         breadcrumbs: [{ message: 'POST /api/v1/patients {"phone":"0712345678"}' }],
         request: {
